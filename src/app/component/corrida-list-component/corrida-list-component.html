@@ -1,0 +1,15 @@
+<section id="div-lista">
+    <h2>Lista de Corridas</h2>
+
+    @for (elem of listaCorridas(); track elem.id) {
+        <div class="corrida-item">
+            <span class="span-dados-corrida">
+                {{ elem.descricao }} - {{ elem.data}}
+            </span>
+        </div>
+    } @empty {
+        <div class="corrida-item">
+            nenhuma ccorrida cadastrada
+        </div>
+    }
+</section>

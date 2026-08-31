@@ -1,0 +1,88 @@
+#cabecalho, #logo, #menu-ul {
+    display: flex;
+    align-items: center;
+}
+
+#logo, #menu-ul {
+    justify-content: center;
+}
+
+
+#cabecalho {
+    background: linear-gradient(90deg, #1a0d0d 0%, #2b1010 55%, #1a0d0d 100%);
+    border-bottom: 2px solid #5a1c10;
+    width: 100%;
+    justify-content: space-between;
+    padding: 0px 30px;
+}
+
+
+#logo {
+    width: 260px;
+    padding: 14px 0px;
+    gap: 14px;
+    justify-content: flex-start;
+}
+
+#logo-icone {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    background-color: #150a0a;
+    border: 1px solid #6b2414;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 0 14px rgba(232, 72, 31, 0.35);
+}
+
+#logo-texto {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+#logo-hellsing {
+    font-family: 'Metal Mania', cursive;
+    font-size: 30px;
+    color: #f2ece4;
+    letter-spacing: 1px;
+}
+
+#logo-sports {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #f2743f;
+    letter-spacing: 5px;
+    margin-top: 4px;
+}
+
+#menu-ul {
+    list-style: none;
+    justify-content: flex-end; 
+    gap: 28px; 
+    flex: 1;
+}
+
+.lnk-menu {
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 4px 2px;
+    font-size: 14px;
+    color: #cfc0b8;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.lnk-menu:hover {
+    color: var(--texto-titulo);
+}
+
+.lnk-menu.ativo {
+    color: var(--texto-titulo);
+    border-bottom: 2px solid var(--botao1);
+}

@@ -1,0 +1,42 @@
+<div id="hero">
+    <div id="hero-icone">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#f2743f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2c1 3 -2 4 -2 7a3 3 0 0 0 6 0c0 -1.5 -1 -2 -1 -3.5c2 1.5 3 4 3 6.5a6 6 0 0 1 -12 0c0 -4.5 3 -6.5 3 -10c0 0 2 -1 3 0z"/>
+        </svg>
+    </div>
+
+    <h1>Hellsing Sports</h1>
+    <p id="hero-subtitulo">Gestão de Corridas e Atletas</p>
+    <p id="hero-texto">Cadastre atletas, organize corridas e gerencie inscrições. Construído com Angular.</p>
+
+    <div id="hero-btns">
+        <a routerLink="/cadastroAtleta" id="btn-primario">Cadastrar Atleta</a>
+        <a routerLink="/listaCorrida" id="btn-secundario">Ver Corridas</a>
+    </div>
+</div>
+
+<div id="cards">
+    <a routerLink="/listaAtleta" class="card">
+        <div class="card-icone">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#e8481f" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+        </div>
+        <div class="card-titulo">Atletas</div>
+        <div class="card-texto">Cadastre, edite e acompanhe todos os atletas da plataforma.</div>
+    </a>
+
+    <a routerLink="/listaCorrida" class="card">
+        <div class="card-icone">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#e8481f" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>
+        </div>
+        <div class="card-titulo">Corridas</div>
+        <div class="card-texto">Organize eventos com data e distâncias disponíveis.</div>
+    </a>
+
+    <a routerLink="/inscricao" class="card">
+        <div class="card-icone">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#e8481f" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <div class="card-titulo">Inscrições</div>
+        <div class="card-texto">Conecte atletas às corridas escolhidas em poucos cliques.</div>
+    </a>
+</div>

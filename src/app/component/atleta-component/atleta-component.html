@@ -1,0 +1,112 @@
+<div id="div-form">
+  <h2>{{ !editar ? 'Cadastro de' : 'Alterar' }} Atleta</h2>
+
+  <form id="form-atleta" (submit)="salvar()">
+    <label for="nome">Nome Completo</label>
+    <input
+      type="text"
+      name="nome"
+      id="nome"
+      [(ngModel)]="nome"
+      class="input01"
+      required
+      maxlength="60"
+      placeholder="Informe seu nome completo"
+    />
+
+    <label for="cpf">CPF</label>
+    <input
+      type="text"
+      name="cpf"
+      id="cpf"
+      [(ngModel)]="cpf"
+      class="input01"
+      required
+      maxlength="80"
+      placeholder="Informe seu CPF"
+    />
+
+    <label for="sexo">Sexo</label>
+    <input type="radio" name="sexo" id="sexoM" [(ngModel)]="sexo" class="btnselecao" value="M" />
+    Masculino
+    <input type="radio" name="sexo" id="sexoF" [(ngModel)]="sexo" class="btnselecao" value="F" />
+    Feminino
+    <input type="radio" name="sexo" id="sexoO" [(ngModel)]="sexo" class="btnselecao" value="O" />
+    Outro
+
+    <label for="dataNascimento">Data de Nascimento</label>
+    <input
+      type="date"
+      name="dataNascimento"
+      id="dataNascimento"
+      [(ngModel)]="dataNascimento"
+      class="input01"
+      required
+    />
+
+    <label for="cep">CEP</label>
+    <input
+      type="text"
+      name="cep"
+      id="cep"
+      [(ngModel)]="cep"
+      class="input02"
+      required
+      maxlength="9"
+      placeholder="informe seu CEP"
+    />
+
+    <label for="rua-logradouro">Rua/Logradouro</label>
+    <input
+      type="text"
+      name="rua-logradouro"
+      id="rua-logradouro"
+      [(ngModel)]="ruaLogradouro"
+      class="input01"
+      required
+      maxlength="100"
+      placeholder="informe sua Rua/logradouro"
+    />
+
+    <label for="bairro">Bairro</label>
+    <input
+      type="text"
+      name="bairro"
+      id="bairro"
+      [(ngModel)]="bairro"
+      class="input02"
+      required
+      maxlength="60"
+      placeholder="informe seu Bairro"
+    />
+
+    <label for="cidade">Cidade</label>
+    <input
+      type="text"
+      name="cidade"
+      id="cidade"
+      [(ngModel)]="cidade"
+      class="input02"
+      required
+      maxlength="60"
+      placeholder="informe sua Cidade"
+    />
+
+    <label for="uf">UF</label>
+    <input
+      type="text"
+      name="uf"
+      id="uf"
+      [(ngModel)]="uf"
+      class="input02"
+      required
+      maxlength="2"
+      placeholder="informe sua UF"
+    />
+
+    <div id="div-btns">
+      <button type="submit" id="btnAdd">{{ !editar ? 'Cadastrar' : 'Alterar' }} Atleta</button>
+      <button type="reset" id="btnLimpar" (click)="limparDados()">Limpar</button>
+    </div>
+  </form>
+</div>

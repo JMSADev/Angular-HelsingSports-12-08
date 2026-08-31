@@ -1,0 +1,31 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, -apple-system, sans-serif;
+}
+
+:root {
+--fundo-pagina: #0d0a0a;
+--fundo-form: #1a1414;
+--borda-form: #3a1414;
+
+--texto-titulo: #f2ece4;
+--texto-cinza: #a89a92;
+
+--botao1: #e8481f;
+--botao2: #4a3530;
+--texto-botao: #ffffff;
+}
+
+/* Força toda a tela a assumir a cor de fundo preta*/
+html, body {
+  height: 100%;
+  background-color: var(--fundo-pagina);
+  color: var(--texto-titulo);
+}
+
+/* Títulos das telas seguem o mesmo estilo condensado do logo, no menu */
+h2 {
+  font-family: 'Oswald', sans-serif;
+}

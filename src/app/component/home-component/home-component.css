@@ -1,0 +1,140 @@
+#hero {
+    max-width: 640px;
+    margin: 70px auto 0px;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+#hero-icone {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+    background-color: #150a0a;
+    border: 1px solid #6b2414;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    box-shadow: 0 0 20px rgba(232, 72, 31, 0.35);
+}
+
+#hero h1 {
+    font-family: 'Metal Mania', cursive;
+    font-size: 44px;
+    color: var(--texto-titulo);
+    line-height: 1.1;
+    font-weight: normal;
+}
+
+#hero-subtitulo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--botao1);
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-top: 8px;
+}
+
+#hero-texto {
+    color: var(--texto-cinza);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 22px;
+}
+
+#hero-btns {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#btn-primario, #btn-secundario {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 6px;
+    transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+#btn-primario:hover, #btn-secundario:hover {
+    opacity: 0.85;
+}
+
+#btn-primario:active, #btn-secundario:active {
+    transform: scale(0.98);
+}
+
+#btn-primario {
+    background-color: var(--botao1);
+    color: var(--texto-botao);
+}
+
+#btn-secundario {
+    background: transparent;
+    border: 1px solid #6b2414;
+    color: var(--texto-titulo);
+}
+
+#cards {
+    display: flex;
+    gap: 20px;
+    max-width: 900px;
+    margin: 50px auto 70px;
+    padding: 0px 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: var(--fundo-form);
+    border: 1px solid var(--borda-form);
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.card:hover {
+    border-color: var(--botao1);
+    transform: translateY(-3px);
+}
+
+.card-icone {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: #150a0a;
+    border: 1px solid #4a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+}
+
+.card-titulo {
+    color: var(--texto-titulo);
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card-texto {
+    color: var(--texto-cinza);
+    font-size: 12px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    #cards {
+        flex-direction: column;
+    }
+}

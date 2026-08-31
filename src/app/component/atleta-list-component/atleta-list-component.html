@@ -1,0 +1,18 @@
+<section id="div-lista">
+  <h2>Lista de Atletas</h2>
+
+  @for (elem of listaAtletas(); track elem.id) {
+    <div class="atleta-item">
+      <span class="span-dados-atleta">
+        {{ elem.id }} - {{ elem.nome }} - {{ elem.cpf }} -
+        {{ calcularIdade(elem.dataNascimento) }} anos - {{ elem.cidade }} / {{ elem.uf }}
+      </span>
+      <span class="span-btns-atleta">
+        <button class="btn-editar" (click)="editar(elem)">Editar</button>
+        <button class="btn-excluir" (click)="excluir(elem.id)">Excluir</button>
+      </span>
+    </div>
+  } @empty {
+    <div class="atleta-item">Nenhum atleta cadastrado</div>
+  }
+</section>

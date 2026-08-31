@@ -1,0 +1,30 @@
+<div id="div-form">
+    <h2>Inscrição na Corrida</h2>
+
+    <form id="form-inscricao" (submit)="salvar()">
+        <label for="atleta">Atleta Cadastrado</label>
+        <select name="atleta" id="atleta" [(ngModel)]="idAtleta" class="input01" required>
+            <option [value]="0" disabled>Selecione o atleta</option>
+            @for (elem of listaAtletas(); track elem.id) {
+                <option [value]="elem.id">{{ elem.nome }}</option>
+            }
+        </select>
+
+        <label for="corrida">Corrida Escolhida</label>
+        <select name="corrida" id="corrida" [(ngModel)]="idCorrida" class="input01" required>
+            <option [value]="0" disabled>Selecione a corrida</option>
+            @for (elem of listaCorridas(); track elem.id) {
+                <option [value]="elem.id">{{ elem.descricao }} - {{ elem.data }}</option>
+            }
+        </select>
+
+        <label for="distancia">Distância da Prova</label>
+        <input type="radio" name="distancia" id="distancia5" [(ngModel)]="distancia" class="btnselecao" value="5km"> 5km
+        <input type="radio" name="distancia" id="distancia10" [(ngModel)]="distancia" class="btnselecao" value="10km"> 10km
+        <input type="radio" name="distancia" id="distancia25" [(ngModel)]="distancia" class="btnselecao" value="25km"> 25km
+
+        <div id="div-btns">
+            <button type="submit" id="btnAdd"> Finalizar Inscrição </button>
+        </div>
+    </form>
+</div>

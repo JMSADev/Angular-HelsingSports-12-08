@@ -1,0 +1,103 @@
+body {
+    background-color: var(--fundo-pagina);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--texto-titulo);
+  }
+  
+  #div-form {
+    width: 500px;
+    min-height: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid var(--borda-form);
+    border-radius: 12px;
+    background-color: var(--fundo-pagina);
+  }
+  
+  h2 {
+    text-align: center;
+    padding: 20px 0px;
+    letter-spacing: 2px;
+    color: var(--texto-titulo);
+    text-transform: uppercase;
+  }
+  
+  #form-inscricao {
+    padding: 25px;
+    border-radius: 12px;
+    background-color: var(--fundo-form);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  }
+  
+  label {
+    width: 100%;
+    display: block;
+    font-size: 0.95em;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--texto-cinza);
+    margin-top: 15px;
+    margin-bottom: 5px;
+  }
+  
+  select {
+    height: 38px;
+    border: 1px solid var(--borda-form);
+    border-radius: 6px;
+    width: 100%;
+    padding: 0 12px;
+    box-sizing: border-box;
+    outline: none;
+    background-color: var(--fundo-pagina);
+    color: var(--texto-titulo);
+    transition: border-color 0.2s;
+  }
+  
+  select:focus {
+    border-color: var(--botao1);
+  }
+  
+  input[type="radio"] {
+    margin-right: 5px;
+    margin-left: 15px;
+    cursor: pointer;
+  }
+  
+  input[type="radio"]:first-of-type {
+    margin-left: 0;
+  }
+  
+  #div-btns {
+    margin: 30px 0px 10px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  button {
+    width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-size: 0.85em;
+    font-weight: bold;
+    color: var(--texto-botao);
+    box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+  }
+  
+  button:hover {
+    opacity: 0.9;
+  }
+  
+  button:active {
+    transform: scale(0.98);
+  }
+  
+  #btnAdd {
+    background-color: var(--botao1);
+  }
